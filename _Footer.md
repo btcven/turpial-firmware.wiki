@@ -1,0 +1,1 @@
+Copyright © 2019 Bitcoin Venezuela and Locha Mesh developers.
